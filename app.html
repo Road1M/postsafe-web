@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PostSafe im App Store</title>
 <meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0; url=https://apps.apple.com/de/app/postsafe-briefe-scannen/id6798171772">
+<noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/de/app/postsafe-briefe-scannen/id6798171772"></noscript>
 <link rel="canonical" href="https://apps.apple.com/de/app/postsafe-briefe-scannen/id6798171772">
 <meta name="theme-color" content="#F1F1EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)">
@@ -22,7 +22,21 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PostSafe — Deine Post kennt ihren Platz.">
 <meta name="twitter:card" content="summary_large_image">
-<script>location.replace("https://apps.apple.com/de/app/postsafe-briefe-scannen/id6798171772");</script>
+<script>
+// One click, counted (Datenschutzerklärung § 8): a single signal to TelemetryDeck with no identifier of the
+// device or the browser — every opening carries the same fixed name, so clicks are counted, never people.
+// The beacon is sent on its own while the App Store opens; nothing waits for it. „?test“ marks a test click.
+(function () {
+  var shop = "https://apps.apple.com/de/app/postsafe-briefe-scannen/id6798171772";
+  try {
+    navigator.sendBeacon("https://nom.telemetrydeck.com/v2/namespace/com.whoisllm/", JSON.stringify([{
+      appID: "727BC036-21D1-434E-AB3B-1DF1973E0110", clientUser: "postsafe.eu/app",
+      type: "Web.appLinkOpened", isTestMode: /[?&]test\b/.test(location.search)
+    }]));
+  } catch (e) {}
+  location.replace(shop);
+})();
+</script>
 <style>
   :root { color-scheme: light dark; }
   body {
