@@ -36,7 +36,7 @@
 <div class="wrap__in">
 
 <h1>Datenschutzerklärung</h1>
-<p class="stand">Gilt für die App <strong>PostSafe</strong> für iOS und für diese Website. Stand: 12. November 2026. · <a href="#english" lang="en">English version below</a></p>
+<p class="stand">Gilt für die App <strong>PostSafe</strong> für iOS und für diese Website. Stand: 30. November 2026. · <a href="#english" lang="en">English version below</a></p>
 
 <h2>Das Wichtigste vorweg</h2>
 <p class="lead">
@@ -57,7 +57,9 @@
       <strong>verschlüsselte Kopie</strong> Ihrer Briefe. Der Server kann sie nicht öffnen. Ich kann es,
       und ich tue es nur, wenn Sie mich bitten, Ihnen Ihre Briefe zurückzugeben.</li>
   <li>Für die Texterkennung wird eine Seite <strong>zur Verarbeitung</strong> an einen europäischen
-      KI-Dienst übertragen und dort nicht zum Training verwendet. Details unten.</li>
+      KI-Dienst übertragen und dort nicht zum Training verwendet; ebenso der Text eines Briefes und was Sie
+      antworten möchten, wenn Sie sich eine Antwort darauf entwerfen lassen (Abschnitt 3b). Details
+      unten.</li>
   <li><strong>Ihre Ordnernamen gehen nur an den KI-Dienst, und nur zum Einsortieren.</strong> Damit ein
       Brief in einem Ihrer vorhandenen Ordner landet, statt dass die App einen neuen anlegt, werden die
       Namen Ihrer Ordner zusammen mit dem Brief zur Verarbeitung übertragen — nur die Namen, ohne Farbe,
@@ -88,6 +90,14 @@
           Einwilligung), siehe Abschnitt 3</td>
       <td>Bis Sie den Brief oder Ihr Konto löschen. Volle Seitenbilder älterer Briefe entfernt die App
           früher von Ihrem Gerät, sobald Ihre iCloud sie sicher hat, und lädt sie beim Öffnen wieder.</td>
+    </tr>
+    <tr>
+      <td><strong>Ihre Antworten</strong> (Abschnitt 3b): Ihr Wunsch, Form, Ton und Sprache, der Text des
+          Entwurfs und Ihre Änderungen daran, beide Anschriften, Bezugszeile und E-Mail-Adresse</td>
+      <td>Im Brief, also in Ihrer privaten iCloud-Datenbank bei Apple und auf Ihrem Gerät</td>
+      <td>Art. 6 Abs. 1 lit. b DSGVO; Art. 9 Abs. 2 lit. a (Ihre Einwilligung für Antworten), wo ein
+          Entwurf besonders geschützte Daten enthält</td>
+      <td>Bis Sie den Brief oder Ihr Konto löschen. Nie in der Notfallkopie</td>
     </tr>
     <tr>
       <td>Kontokennung: Nutzer-ID, Apple-Kennung und die E-Mail-Adresse, die Apple übermittelt — Ihre
@@ -179,10 +189,34 @@
       <td>Gelöscht mit Ihrem Konto</td>
     </tr>
     <tr>
+      <td><strong>Zählung der Antworten:</strong> je Entwurf Kennungen — Ihre, die des Briefes und die des
+          Entwurfs —, ob er fertig wurde, wie oft er versucht wurde, und Zeitpunkte, dazu Zählerstände —
+          <strong>nie der Inhalt</strong>. Damit gelten die Grenzen von drei Entwürfen je Brief und zwanzig
+          am Tag</td>
+      <td>Supabase, Frankfurt am Main</td>
+      <td>Art. 6 Abs. 1 lit. b DSGVO (die drei Entwürfe je Brief); für die zwanzig am Tag und weitere
+          Schutzgrenzen Art. 6 Abs. 1 lit. f — das berechtigte Interesse, eine unbegrenzte Nutzung auf
+          meine Kosten abzuwehren</td>
+      <td>Der Eintrag zu einem Entwurf, der fertig wurde: Dauer des Kontos, auch wenn Sie den Brief
+          löschen — davon erfährt der Server nichts. Der Eintrag zu einem, der nie fertig wurde: 48 Stunden
+          nach dem letzten Versuch, entfernt mit der nächsten Anfrage nach einer Antwort danach. Gelöscht
+          mit Ihrem Konto</td>
+    </tr>
+    <tr>
       <td>Briefinhalt <strong>während der Verarbeitung</strong> (Seitenbild, erkannter Text) und die
           Namen Ihrer Ordner, damit der Brief einem davon zugeordnet werden kann</td>
       <td>Mistral AI, Rechenzentren in der EU</td>
       <td>Art. 6 Abs. 1 lit. b und Art. 9 Abs. 2 lit. a DSGVO</td>
+      <td>Nur für die Dauer der Verarbeitung. Danach behält Mistral nichts
+          (Null-Datenspeicherung)</td>
+    </tr>
+    <tr>
+      <td><strong>Für eine Antwort, während der Entwurf entsteht:</strong> der gespeicherte Text des
+          Briefes, soweit möglich ohne das Anschriftfeld, Ihr Wunsch, Form, Ton, Sprache und fünf Angaben
+          aus dem Brief; zurück der Entwurf (Einzelheiten in Abschnitt 3b)</td>
+      <td>Mistral AI, Rechenzentren in der EU</td>
+      <td>Art. 6 Abs. 1 lit. b DSGVO (Sie fordern den Entwurf an) und Art. 9 Abs. 2 lit. a (Ihre
+          Einwilligung für Antworten)</td>
       <td>Nur für die Dauer der Verarbeitung. Danach behält Mistral nichts
           (Null-Datenspeicherung)</td>
     </tr>
@@ -236,11 +270,13 @@
 
 <div class="note">
   <strong>Was mein Server niemals lesbar speichert:</strong> Briefbilder, erkannte Texte, Absendernamen,
-  Beträge, Ordnernamen, Betreffzeilen oder Fristdaten. Die einzige Ausnahme ist die verschlüsselte
+  Beträge, Ordnernamen, Betreffzeilen, Fristdaten, Antwortentwürfe oder was Sie antworten möchten. Die
+  einzige Ausnahme ist die verschlüsselte
   Notfallkopie, und nur, wenn Sie ihr zugestimmt haben. Lesbar gespeichert wird nur Text, den Sie selbst
   über „Feedback senden“ schicken. Auch die Server-Protokolle sind auf einen festen
   Satz technischer Felder beschränkt — Ereignisname, Endpunkt, pseudonyme Nutzerkennung, Kennung des
-  Verarbeitungslaufs, Fehlercode, Anzahl und Dauer. Freitext kommt darin nicht vor.
+  Verarbeitungslaufs, Fehlercode, Anzahl und Dauer, bei einer Antwort außerdem, ob als Brief oder E-Mail
+  und in welchem Ton. Freitext kommt darin nicht vor.
 </div>
 
 <h2>3. Besondere Kategorien personenbezogener Daten</h2>
@@ -298,6 +334,61 @@
   gelöscht. Das Ende eines Abonnements löscht nichts; es wird dann nur nichts Neues mehr hochgeladen.
 </p>
 
+<h2>3b. Antworten auf einen Brief</h2>
+<p>
+  Auf Ihren Wunsch schreibt PostSafe den <strong>Entwurf einer Antwort</strong> auf einen Brief, als Brief
+  oder als E-Mail — nur dann, wenn Sie bei einem Brief auf „Antworten“ und danach auf „Schreiben“ tippen.
+  <strong>PostSafe verschickt nichts.</strong> Ob und an wen die Antwort geht, entscheiden Sie: Sie drucken
+  oder teilen sie selbst oder schicken sie aus Ihrem eigenen Postfach.
+</p>
+<p>
+  <strong>Was dafür an Mistral AI geht:</strong> der gespeicherte Text des Briefes, Ihr Wunsch (ein Vorschlag
+  der App oder Ihre eigenen Worte), Form, Ton und Sprache der Antwort und fünf Angaben aus dem Brief:
+  Absender, dessen Anschrift, Titel, Datum und Aktenzeichen oder Kundennummer. Aus dem Text schneidet die App
+  vorher auf Ihrem iPhone die Zeilen des Anschriftfelds mit Ihrem Namen und Ihrer Adresse heraus, soweit sie
+  sie darin wiederfindet. Nicht dabei sind Ordnernamen und Ihre Kontokennung, also auch nicht die
+  E-Mail-Adresse Ihres Kontos. Zurück kommt der Entwurf. Den Absenderblock der Antwort setzt die App auf
+  Ihrem iPhone ein; Ihr Name und Ihre Adresse werden dafür nicht eigens übertragen.
+</p>
+<p>
+  Zwei Ausnahmen gibt es: Ihr Name geht mit, wo der Brief ihn im Text verwendet, etwa in „Sehr geehrte Frau
+  Muster“; und bei Briefen, zu denen kein Anschriftfeld gespeichert ist — etwa weil sie ausgelesen wurden,
+  bevor Ihre App Antworten konnte —, geht der Text so, wie er erkannt wurde, samt Anschriftfeld. Beides hatte
+  Mistral beim Auslesen des Briefes schon einmal erhalten. Für Briefe ohne gespeicherte Absenderanschrift
+  kommen außerdem Anschrift und E-Mail-Adresse des Absenders zurück, wie sie im Brief stehen; die App setzt
+  sie nur in diesen Entwurf ein und legt sie nicht beim Brief ab.
+</p>
+<p>
+  Es ist derselbe Dienst unter denselben Bedingungen wie beim Auslesen: Rechenzentren in der EU,
+  Null-Datenspeicherung, kein Training (Abschnitt 4). Mein Server reicht die Anfrage nur durch und behält
+  nichts von ihrem Inhalt — weder den Brieftext noch Ihren Wunsch noch den Entwurf. Was er je Entwurf
+  vermerkt, steht in Abschnitt 2.
+</p>
+<p>
+  <strong>Dafür gibt es eine eigene Einwilligung.</strong> Eine Antwort zu schreiben ist ein anderer Zweck,
+  als einen Brief zu lesen. Deshalb fragt die App gesondert, beim ersten Tippen auf „Antworten“, und nennt
+  dabei Mistral AI und ausdrücklich auch Persönliches wie Gesundheitsdaten. Rechtsgrundlage ist Art. 6 Abs. 1
+  lit. b DSGVO (Sie fordern den Entwurf an) und Ihre ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a.
+  Die Einwilligung zum Scannen bleibt davon unberührt; keine wird aus der anderen abgeleitet. Ihre
+  Einwilligung und ein späterer Widerruf werden, wie bei den anderen, als Einwilligungsnachweis gespeichert.
+  <strong>Widerrufen können Sie
+  jederzeit</strong>, unter Einstellungen → Datenschutz → „Antworten mit KI“. Dann entstehen keine neuen
+  Entwürfe mehr; Ihre vorhandenen Antworten bleiben, denn sie sind Ihr Text.
+</p>
+<p>
+  <strong>Wo Ihre Antworten liegen:</strong> im Brief selbst, also in Ihrer privaten iCloud und auf Ihrem
+  Gerät. Sie werden mit dem Brief oder mit Ihrem Konto gelöscht und sind im Export enthalten (eigene Datei
+  <em>daten/antworten.json</em>). In die Notfallkopie kommen sie nicht.
+</p>
+<p>
+  Sprechen Sie Ihren Wunsch ein, wandelt Ihr iPhone die Aufnahme selbst in Text um; die Aufnahme wird weder
+  gespeichert noch gesendet, weiter geht nur der Text. Eine Unterschrift, die Sie unter eine Antwort setzen,
+  speichert PostSafe nicht — sie steht nur auf dem Blatt, solange es offen ist, und in einem PDF, das Sie in
+  dieser Zeit drucken oder teilen. Ein geteiltes PDF legt die App nur vorübergehend im temporären Speicher
+  Ihres iPhones ab und entfernt es, sobald Sie mit dem Teilen fertig sind; bleibt es einmal liegen, räumt
+  iOS diesen Speicher auf.
+</p>
+
 <h2>4. Empfänger und Auftragsverarbeiter</h2>
 <p>
   Ich setze die folgenden Dienstleister ein. Mit allen bestehen Verträge zur Auftragsverarbeitung nach
@@ -312,8 +403,8 @@
   </thead>
   <tbody>
     <tr><td>Apple (iCloud, CloudKit, Sign in with Apple, App Attest)</td><td>Speicherung Ihrer Briefe in Ihrer eigenen iCloud, Anmeldung, Bestätigung der echten App für die kostenlosen Scans</td><td>Apple-Infrastruktur</td><td>Nach Apples Bedingungen; abgedeckt über das Apple Developer Program License Agreement</td></tr>
-    <tr><td>Supabase</td><td>Konto, Kontingentverwaltung, Abo-Status, gekaufte Briefe, Einladungscodes, Feedback; Weiterleitung der Seiten an den KI-Dienst, ohne sie aufzubewahren; Ablage der verschlüsselten Notfallkopie, nur mit Ihrer Zustimmung</td><td>AWS-Region Frankfurt am Main (eu-central-1)</td><td>Keine — die Region wurde bewusst gewählt und ist nachträglich nicht änderbar</td></tr>
-    <tr><td>Mistral AI (französische SAS)</td><td>Texterkennung und Verständnis eines Briefes</td><td>Rechenzentren in der EU</td><td>Keine</td></tr>
+    <tr><td>Supabase</td><td>Konto, Kontingentverwaltung, Abo-Status, gekaufte Briefe, Einladungscodes, Feedback; Weiterleitung der Seiten an den KI-Dienst und, für eine Antwort, des Brieftextes und Ihres Wunsches, ohne sie aufzubewahren; Zählung der Antwortentwürfe; Ablage der verschlüsselten Notfallkopie, nur mit Ihrer Zustimmung</td><td>AWS-Region Frankfurt am Main (eu-central-1)</td><td>Keine — die Region wurde bewusst gewählt und ist nachträglich nicht änderbar</td></tr>
+    <tr><td>Mistral AI (französische SAS)</td><td>Texterkennung und Verständnis eines Briefes; auf Ihren Wunsch der Entwurf einer Antwort (Abschnitt 3b)</td><td>Rechenzentren in der EU</td><td>Keine</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Prüfung und Verwaltung des Abo-Status und der Käufe von Briefen</td><td>USA</td><td>Ja. Grundlage sind die <strong>Standardvertragsklauseln</strong> der EU-Kommission (Durchführungsbeschluss 2021/914)</td></tr>
     <tr><td>TelemetryDeck GmbH</td><td>Anonyme Nutzungsstatistik; Zählung des Kurzlinks postsafe.eu/app (Abschnitt 8)</td><td>Deutschland und Finnland</td><td>Keine</td></tr>
     <tr><td>GitHub, Inc.</td><td>Auslieferung <em>dieser Website</em></td><td>USA</td><td>Ja, siehe Abschnitt 8</td></tr>
@@ -324,7 +415,8 @@
 <h3>Keine Nutzung Ihrer Briefe zum Training von KI-Modellen</h3>
 <p>
   Für die Texterkennung und das Einsortieren werden der Briefinhalt und die Namen Ihrer Ordner an
-  Mistral AI übertragen. Für das genutzte Konto ist die
+  Mistral AI übertragen, für einen Antwortentwurf der Brieftext und Ihr Wunsch (Abschnitt 3b). Für das
+  genutzte Konto ist die
   Verwendung von API-Daten zum Training der Modelle <strong>abgeschaltet</strong>, ebenso die sogenannten
   Labs-Modelle, für die diese Abschaltung nicht gälte. Diese Einstellung wird vor jeder
   Veröffentlichung der App erneut überprüft.
@@ -386,6 +478,12 @@
   mitgeschickt, und nichts davon lässt sich mit Ihrem PostSafe-Konto verbinden.
 </p>
 <p>
+  Beim Antworten zählt die App nur, dass nach der Einwilligung gefragt wurde und wie Sie entschieden haben,
+  und dass ein Entwurf entstand — ob als Brief oder E-Mail, aus einem Vorschlag oder mit eigenen Worten, in
+  welchem Ton und als wievielter zu seinem Brief (1 bis 3). Kein Wort aus Brief, Wunsch oder Entwurf, und
+  nicht, um welchen Brief es geht.
+</p>
+<p>
   <strong>Technische Angaben, die die Statistik-Software selbst mitschickt:</strong> Gerätemodell,
   iOS- und App-Version, Sprache, Region und Zeitzone, Bildschirmgröße, ob Bedienungshilfen wie größere
   Schrift eingeschaltet sind, das Datum der ersten Nutzung und wie oft und wie lange die App benutzt
@@ -430,7 +528,7 @@
 <h3>Drei dieser Rechte üben Sie direkt in der App aus</h3>
 <ul>
   <li><strong>Auskunft und Datenübertragbarkeit:</strong> Der Export in den Einstellungen erzeugt eine
-      ZIP-Datei mit Ihrem <em>vollständigen</em> Archiv — allen Metadaten als JSON und jeder
+      ZIP-Datei mit Ihrem <em>vollständigen</em> Archiv — allen Metadaten und Ihren Antworten als JSON und jeder
       Originalseite als Bilddatei; Seitenbilder älterer Briefe holt die App dafür aus Ihrer iCloud, und
       eine Seite, die sich nicht laden lässt, ist im Archiv als fehlend vermerkt. Kein Ticket, keine
       Wartezeit. <strong>Der Export ist nie an ein Abo
@@ -549,7 +647,7 @@
 <section class="lang-en" lang="en" id="english">
 
 <h1>Privacy Policy</h1>
-<p class="stand">English version. Applies to the <strong>PostSafe</strong> app for iOS and to this website. Effective: November 12, 2026.</p>
+<p class="stand">English version. Applies to the <strong>PostSafe</strong> app for iOS and to this website. Effective: November 30, 2026.</p>
 <p>
   This is the English translation of the German privacy policy above. Section 12 adds information for
   users in the United States.
@@ -574,7 +672,8 @@
       <strong>encrypted copy</strong> of your letters. The server cannot open it. I can, and I do so only if
       you ask me to give your letters back to you.</li>
   <li>For text recognition, a page is transferred <strong>for processing</strong> to a European AI service
-      and is not used there for training. Details below.</li>
+      and is not used there for training; so are the text of a letter and what you want the reply to say,
+      if you have PostSafe draft a reply to it (section 3b). Details below.</li>
   <li><strong>Your folder names go only to the AI service, and only for sorting.</strong> So that a letter
       lands in one of your existing folders instead of the app creating a new one, the names of your
       folders are transferred together with the letter for processing — only the names, without color,
@@ -604,6 +703,15 @@
       <td>Until you delete the letter or your account. The app removes full page images of older letters
           from your device earlier, once your iCloud has them safely, and loads them again when you open
           the letter.</td>
+    </tr>
+    <tr>
+      <td><strong>Your replies</strong> (section 3b): what you wanted the reply to say, format, tone and
+          language, the text of the draft and your changes to it, both addresses, the reference line and the
+          email address</td>
+      <td>In the letter, that is, in your private iCloud database at Apple and on your device</td>
+      <td>Art. 6(1)(b) GDPR; Art. 9(2)(a) (your consent to replies) where a draft contains special-category
+          data</td>
+      <td>Until you delete the letter or your account. Never in the emergency copy</td>
     </tr>
     <tr>
       <td>Account identifiers: user ID, Apple identifier and the email address Apple provides — your real
@@ -692,10 +800,32 @@
       <td>Deleted with your account</td>
     </tr>
     <tr>
+      <td><strong>Counting replies:</strong> per draft identifiers — yours, the letter’s and the draft’s —
+          whether it was completed, how often it was attempted, and times, plus counters —
+          <strong>never the content</strong>. This is how the limits of three drafts per letter and twenty a
+          day apply</td>
+      <td>Supabase, Frankfurt am Main</td>
+      <td>Art. 6(1)(b) GDPR (the three drafts per letter); for the twenty a day and further safeguards
+          Art. 6(1)(f) — the legitimate interest in preventing unlimited use at my expense</td>
+      <td>The entry for a draft that was completed: for the life of the account, even if you delete the
+          letter — the server does not learn of that. The entry for one that was never completed: 48 hours
+          after the last attempt, removed with the next request for a reply after that. Deleted with your
+          account</td>
+    </tr>
+    <tr>
       <td>Letter content <strong>during processing</strong> (page image, recognized text) and the names of
           your folders, so the letter can be assigned to one of them</td>
       <td>Mistral AI, data centers in the EU</td>
       <td>Art. 6(1)(b) and Art. 9(2)(a) GDPR</td>
+      <td>Only for the duration of processing. Afterwards Mistral keeps nothing (zero data
+          retention)</td>
+    </tr>
+    <tr>
+      <td><strong>For a reply, while the draft is written:</strong> the letter’s stored text, where
+          possible without the address field, what you want the reply to say, format, tone, language and five
+          details from the letter; back, the draft (details in section 3b)</td>
+      <td>Mistral AI, data centers in the EU</td>
+      <td>Art. 6(1)(b) GDPR (you ask for the draft) and Art. 9(2)(a) (your consent to replies)</td>
       <td>Only for the duration of processing. Afterwards Mistral keeps nothing (zero data
           retention)</td>
     </tr>
@@ -748,11 +878,13 @@
 
 <div class="note">
   <strong>What my server never stores in readable form:</strong> letter images, recognized text, sender
-  names, amounts, folder names, subject lines or deadline dates. The only exception is the encrypted
+  names, amounts, folder names, subject lines, deadline dates, reply drafts or what you want to reply. The
+  only exception is the encrypted
   emergency copy, and only if you have agreed to it. The only text stored in readable form is what you
   send yourself via “Send feedback”. The server logs, too, are limited to a fixed set of technical
-  fields — event name, endpoint, pseudonymous user ID, processing run ID, error code, count and duration.
-  Free text does not appear in them.
+  fields — event name, endpoint, pseudonymous user ID, processing run ID, error code, count and duration,
+  and for a reply also whether it was a letter or an email, and the tone. Free text does not appear in
+  them.
 </div>
 
 <h2>3. Special categories of personal data</h2>
@@ -805,6 +937,58 @@
   nothing; nothing new is uploaded after that.
 </p>
 
+<h2>3b. Replying to a letter</h2>
+<p>
+  At your request, PostSafe writes the <strong>draft of a reply</strong> to a letter, as a letter or as an
+  email — only when you tap “Reply” on a letter and then “Write”. <strong>PostSafe sends nothing.</strong>
+  Whether and to whom the reply goes is your decision: you print or share it yourself, or send it from your
+  own mailbox.
+</p>
+<p>
+  <strong>What goes to Mistral AI for this:</strong> the letter’s stored text, what you want the reply to say
+  (a suggestion from the app or your own words), the format, tone and language of the reply, and five details
+  from the letter: the sender, their address, the title, the date and the reference or customer number. From
+  the text, the app first cuts out on your iPhone the lines of the address field with your name and address,
+  as far as it finds them there. Not included are folder names and your account identifier, so not your
+  account’s email address either. What comes back is the draft. The app adds the reply’s sender block on your
+  iPhone; your name and address are not transferred separately for it.
+</p>
+<p>
+  There are two exceptions: your name goes along where the letter uses it in its text, as in “Dear Ms.
+  Muster”; and for letters with no address field on record — for example because they were read before your
+  app could draft replies — the text goes as it was recognized, address field included. Mistral had already
+  received both once, when the letter was read. For letters with no sender’s address on record, the sender’s
+  address and email also come back, as printed in the letter; the app puts them into this draft only and does
+  not store them with the letter.
+</p>
+<p>
+  It is the same service under the same terms as reading: data centers in the EU, zero data retention, no
+  training (section 4). My server only passes the request through and keeps none of its content — not the
+  letter text, not what you want to say, not the draft. What it records per draft is in section 2.
+</p>
+<p>
+  <strong>This has a consent of its own.</strong> Writing a reply is a different purpose from reading a
+  letter. So the app asks separately, the first time you tap “Reply”, and names Mistral AI and expressly also
+  personal details such as health data. The legal basis is Art. 6(1)(b) GDPR (you ask for the draft) and your
+  explicit consent under Art. 9(2)(a). The consent to scanning is not affected; neither is inferred from the
+  other. Your consent and any later withdrawal are stored as a consent record, like the others.
+  <strong>You can withdraw your consent at any
+  time</strong>, under Settings → Privacy → “Replies with AI”. No new drafts are written after that; your
+  existing replies stay, because they are your text.
+</p>
+<p>
+  <strong>Where your replies are stored:</strong> in the letter itself, that is, in your private iCloud and on
+  your device. They are deleted with the letter or with your account and are included in the export (a file
+  of their own, <em>daten/antworten.json</em>). They are not put into the emergency copy.
+</p>
+<p>
+  If you speak what you want to say instead of typing it, your iPhone turns the recording into text itself;
+  the recording is neither stored nor sent, only the text goes on. A signature you put under a reply is not
+  stored by PostSafe — it is on the page only while it is open, and in a PDF you print or share during that
+  time. A shared PDF is kept only briefly in your iPhone’s temporary storage, and the app removes it as soon
+  as you have finished sharing; if one is ever left behind, iOS clears that storage.
+</p>
+
 <h2>4. Recipients and processors</h2>
 <p>
   I use the following service providers. Data processing agreements under Art. 28 GDPR are in place with
@@ -818,8 +1002,8 @@
   </thead>
   <tbody>
     <tr><td>Apple (iCloud, CloudKit, Sign in with Apple, App Attest)</td><td>Storing your letters in your own iCloud, sign-in, confirming the genuine app for the free scans</td><td>Apple infrastructure</td><td>Under Apple’s terms; covered by the Apple Developer Program License Agreement</td></tr>
-    <tr><td>Supabase</td><td>Account, quota management, subscription status, purchased letters, invitation codes, feedback; passing pages on to the AI service without keeping them; storing the encrypted emergency copy, only with your consent</td><td>AWS region Frankfurt am Main (eu-central-1)</td><td>None — the region was chosen deliberately and cannot be changed afterwards</td></tr>
-    <tr><td>Mistral AI (French SAS)</td><td>Text recognition and understanding of a letter</td><td>Data centers in the EU</td><td>None</td></tr>
+    <tr><td>Supabase</td><td>Account, quota management, subscription status, purchased letters, invitation codes, feedback; passing pages on to the AI service and, for a reply, the letter text and what you want to say, without keeping them; counting reply drafts; storing the encrypted emergency copy, only with your consent</td><td>AWS region Frankfurt am Main (eu-central-1)</td><td>None — the region was chosen deliberately and cannot be changed afterwards</td></tr>
+    <tr><td>Mistral AI (French SAS)</td><td>Text recognition and understanding of a letter; at your request, the draft of a reply (section 3b)</td><td>Data centers in the EU</td><td>None</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Checking and managing subscription status and purchases of letters</td><td>USA</td><td>Yes. Based on the European Commission’s <strong>Standard Contractual Clauses</strong> (Implementing Decision 2021/914)</td></tr>
     <tr><td>TelemetryDeck GmbH</td><td>Anonymous usage statistics; counting the short link postsafe.eu/app (section 8)</td><td>Germany and Finland</td><td>None</td></tr>
     <tr><td>GitHub, Inc.</td><td>Delivering <em>this website</em></td><td>USA</td><td>Yes, see section 8</td></tr>
@@ -830,7 +1014,7 @@
 <h3>Your letters are not used to train AI models</h3>
 <p>
   For text recognition and sorting, the letter content and the names of your folders are transferred to
-  Mistral AI. For the account used, the use of API data for training models is <strong>turned
+  Mistral AI, and for a reply draft the letter text and what you want to say (section 3b). For the account used, the use of API data for training models is <strong>turned
   off</strong>, as are the so-called Labs models, for which this opt-out would not apply. This setting is
   checked again before every release of the app.
 </p>
@@ -887,6 +1071,12 @@
   to your PostSafe account.
 </p>
 <p>
+  For replies, the app only counts that consent was asked for and how you decided, and that a draft was
+  written — as a letter or an email, from a suggestion or in your own words, in which tone, and which of its
+  letter’s drafts it was (1 to 3). Not a word from the letter, from what you wanted to say or from the draft,
+  and not which letter it is about.
+</p>
+<p>
   <strong>Technical details the statistics software sends by itself:</strong> device model, iOS and app
   version, language, region and time zone, screen size, whether accessibility features such as larger text
   are turned on, the date of first use and how often and how long the app is used.
@@ -928,7 +1118,7 @@
 <h3>You exercise three of these rights directly in the app</h3>
 <ul>
   <li><strong>Access and data portability:</strong> The export in Settings creates a ZIP file with your
-      <em>complete</em> archive — all metadata as JSON and every original page as an image file; for older
+      <em>complete</em> archive — all metadata and your replies as JSON and every original page as an image file; for older
       letters the app fetches the page images from your iCloud, and a page that cannot be loaded is marked
       as missing in the archive. No ticket, no waiting. <strong>Export is never tied to a
       subscription.</strong></li>
@@ -1058,7 +1248,8 @@
       set out in the separate <a href="health-data.html">Consumer Health Data Privacy Policy</a>.</li>
   <li><strong>Categories of personal information.</strong> In the terms of US state laws, PostSafe
       processes identifiers (user ID, Apple identifier, email address), commercial information
-      (subscription status, purchased letters) and the content of the documents you scan, which can
+      (subscription status, purchased letters) and the content of the documents you scan and of the replies
+      you have drafted to them, which can
       include sensitive personal information such as health, financial or government identification
       details. Usage statistics are anonymous (section 5). The sources are you and your device, and Apple
       for sign-in and purchases. The purposes are only those in sections 2 to 5, and the only recipients
